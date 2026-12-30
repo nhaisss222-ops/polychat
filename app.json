@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "polychat-expo",
-    "slug": "polychat-expo",
+    "name": "PolyChat",
+    "slug": "polychat",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
